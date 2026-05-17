@@ -1,6 +1,6 @@
-import path from 'path';
-import resolve from '@rollup/plugin-node-resolve';
-import { terser } from 'rollup-plugin-terser';
+import path from 'path'
+import resolve from '@rollup/plugin-node-resolve'
+import { terser } from 'rollup-plugin-terser'
 
 export default [
   // Unminified version
@@ -47,11 +47,11 @@ export default [
     input: 'src/app.js', // Entry point of your library
     output: {
       file: path.resolve('dist', 'p5.sound.min.js'),
-      format: 'iife', // Change to IIFE format
+      format: 'es',
     },
     plugins: [
       resolve(), // Resolves node_modules
       terser(), // Minify the output
     ],
   }
-];
+]
